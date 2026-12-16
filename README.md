@@ -1,6 +1,6 @@
 ### JubairH - @meJubair
 
-Hi, I am Jubair, a web development student at [Business College Helsinki](https://en.bc.fi/). 
+Hi, I am Jubair, a former web development student at [Business College Helsinki](https://en.bc.fi/). 
 
 
 Feel free to find me on: 
